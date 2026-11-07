@@ -1,0 +1,22 @@
+# Generated lab certificates, private keys, and login password.
+# Recreated by ./lab.sh init; keep each checkout's files local.
+/tls/
+/auth/
+
+# Local credentials and environment overrides.
+/credentials/
+/.aws/
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Private keys and potentially key-bearing bundles outside tls/.
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local build output.
+/bin/
